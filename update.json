@@ -1,7 +1,7 @@
 {
- "version": "1.0.2",
- "code": 3,
- "size": 6337990,
- "sha256": "efb7c94547fac6b9692ffc0a33a190c9d03dab744e527105a6693f34d5c58cd9",
- "neu": "Neues App-Symbol: der Hamster am Tresen"
+ "version": "1.1.0",
+ "code": 4,
+ "size": 7616006,
+ "sha256": "0dc06e21e03b65c5e6e5882dd6698886f2bd962011e1965ec412bfa524deba57",
+ "neu": "Barmusik, ein Intro und NPCs, damit ihr alle Spiele auch zu zweit spielen könnt"
 }

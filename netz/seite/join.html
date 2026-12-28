@@ -112,7 +112,7 @@ button.werk{all:unset;cursor:pointer;display:block;border-radius:20px}button.wer
 #pause{position:fixed;inset:0;z-index:4;background:#07050ff0;display:grid;place-content:center;text-align:center;gap:8px;padding:20px}
 </style></head><body>
 <main id="app"></main><div id="pause" hidden><h1>Pause</h1><p class="dim">Am Tablet geht es gleich weiter.</p></div><div id="weg" role="status" hidden>Verbindung weg. Ich versuche es weiter …</div>
-<script>const PROJEKT={"name": "Akkis Gaming Bar", "paket": "de.akki.gamingbar", "version": "1.0.2", "adresse": "https://akkis-gaming-bar.show-36t6q.workers.dev", "github": "DieserAkkie/akkis-gaming-bar", "stimme": ["/ton/stimme-saetze.bin?v=6ca58555", "/ton/stimme-fragen.bin?v=2d6f7b1d", "/ton/stimme-antworten.bin?v=90cd6c77"]};</script>
+<script>const PROJEKT={"name": "Akkis Gaming Bar", "paket": "de.akki.gamingbar", "version": "1.1.0", "adresse": "https://akkis-gaming-bar.show-36t6q.workers.dev", "github": "DieserAkkie/akkis-gaming-bar", "stimme": ["/ton/stimme-saetze.bin?v=6ca58555", "/ton/stimme-fragen.bin?v=2d6f7b1d", "/ton/stimme-antworten.bin?v=90cd6c77"]};</script>
 <script>/* Verbindung auf dem Handy. Dieselbe Seite läuft über Cloudflare (WebSocket) und direkt vom Tablet (EventSource).
    HANDY.start({zeige(m), weg(ja), raum(fehler)})   m = letzte Ansicht vom Tablet, weg = Verbindung unterbrochen,
                                                     raum = Raumcode fehlt oder ist falsch
@@ -194,7 +194,9 @@ return [
  ['Hase',K+'<path d="M42 30C32 22 29 6 36 2c7-1 11 14 11 26zM58 30c10-8 13-24 6-28-7-1-11 14-11 26z"/>'],
  ['Narr',K+'<path d="M32 38C30 26 20 22 12 30c0-16 18-22 27-13 3-10 19-10 22 0 9-9 27-3 27 13-8-8-18-4-20 8q-18-8-36 0z"/><circle cx="12" cy="33" r="4.500"/><circle cx="88" cy="33" r="4.500"/>'],
  ['Cowboy',K+'<path d="M35 31c0-14 4-21 9-20 3 .6 4 3 6 3s3-2.400 6-3c5-1 9 6 9 20z"/><path d="M13 25c5 9 20 8 37 8s32 1 37-8c2 12-10 16-37 16S11 37 13 25z"/>']]})();
-const avatar=(p,raus)=>{const f=FARBEN[p.farbe]||FARBEN[0],a=AVATARE[p.av]||AVATARE[0],i='g'+(p.farbe||0);
+/* NPCs sind immer Roboter, daran erkennt man sie überall */
+const ROBOTER=['Roboter','<path d="M48.500 8h3v14h-3z"/><circle cx="50" cy="8" r="5"/><rect x="28" y="21" width="44" height="42" rx="10"/><path d="M22 34h4v16h-4zM74 34h4v16h-4zM43 63h14v8H43z"/><path d="M21 100c0-19 8-29 20-29h18c12 0 20 10 20 29z"/>'];
+const avatar=(p,raus)=>{const f=FARBEN[p.farbe]||FARBEN[0],a=p.npc?ROBOTER:AVATARE[p.av]||AVATARE[0],i='g'+(p.farbe||0);
  return `<svg class="av${raus?' raus':''}" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="${i}" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".16" stop-color="${f}"/><stop offset="1" stop-color="${f}" stop-opacity=".13"/></radialGradient><clipPath id="rund"><circle cx="50" cy="50" r="48"/></clipPath></defs><circle cx="50" cy="50" r="48" fill="#120a20"/><circle cx="50" cy="50" r="48" fill="url(#${i})"/><g clip-path="url(#rund)"><g fill="#fff" opacity=".85" transform="translate(0 6.300)">${a[1]}</g><g fill="#0c0714" transform="translate(0 8.500)">${a[1]}</g><g fill="${f}"><circle cx="43.500" cy="55" r="2.300"/><circle cx="56.500" cy="55" r="2.300"/></g></g><circle cx="50" cy="50" r="48" fill="none" stroke="${f}" stroke-width="3" opacity=".8"/></svg>`};
 /* Baut die Ansicht um, ohne sie neu anzulegen: Animationen laufen nur bei neuen Teilen. data-k = Kennung, data-fix = nicht anfassen */
 const morph=(a,b)=>{const n=[...b.childNodes];n.forEach((x,i)=>{const o=a.childNodes[i];
@@ -210,7 +212,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 
 /* Kurze Regeln und Einstellungen je Spiel. Werden auf Tablet und Handy gezeigt. */
 const INFO={
- bodenlos:{name:'Bodenlos',satz:'Die bodenloseste Antwort gewinnt.',spieler:'3 bis 10 Spieler',regeln:[
+ bodenlos:{name:'Bodenlos',satz:'Die bodenloseste Antwort gewinnt.',spieler:'2 bis 10 Spieler, mit NPCs',regeln:[
   'Jeder hat zehn weiße Karten auf dem Handy. Reihum ist einer der Spielleiter.',
   'Der Spielleiter liest die schwarze Karte vor. Alle anderen legen verdeckt die Antwort, die am schlimmsten passt.',
   'Die Antworten werden gemischt und einzeln vorgelesen. Niemand sieht, von wem sie sind.',
@@ -226,7 +228,7 @@ const INFO={
   'War es gelogen, trifft es den Lügner. War es wahr, trifft es den, der gezweifelt hat.',
   'Revolver: Sechs Kammern, eine ist geladen. Mit jedem Versuch steigt das Risiko. Oder ihr spielt mit Leben.',
   'Wer keine Karten mehr hat, wird übersprungen. Hat nur noch einer Karten, muss er anzweifeln. Der Letzte am Tisch gewinnt.']},
- kontext:{name:'Aus dem Kontext',satz:'Verdreh, was andere gesagt haben.',spieler:'3 bis 10 Spieler',regeln:[
+ kontext:{name:'Aus dem Kontext',satz:'Verdreh, was andere gesagt haben.',spieler:'2 bis 10 Spieler, mit NPCs',regeln:[
   'Jeder bekommt auf dem Handy eine eigene, harmlose Frage und schreibt eine Antwort.',
   'Die Antworten wandern weiter. Du bekommst die Aussage von jemand anderem und eine Formatkarte, zum Beispiel Schlagzeile, Dating-Profil oder Bewertung.',
   'Verdrehe die Aussage so, dass sie im neuen Zusammenhang möglichst peinlich oder absurd klingt.',

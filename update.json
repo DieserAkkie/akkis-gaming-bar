@@ -1,7 +1,7 @@
 {
- "version": "1.8.0",
- "code": 12,
- "size": 6104642,
- "sha256": "cb6053c2bcd5b78b3776ba9f54cfd1533d9a12f3a3fc87848ac7b18eda90ef3a",
- "neu": "Streamer-Modus: Dieses Gerät zeigt nur noch das Bild für Fernseher oder Beamer, gesteuert wird alles am Handy mit der Krone. Und in allen Spielen können jetzt bis zu 12 Leute mitspielen."
+ "version": "1.8.1",
+ "code": 13,
+ "size": 6100546,
+ "sha256": "1b273852055b09dd4c56fac694f654cf09ac65a9cdcdab8007e9e175adae3184",
+ "neu": "Der Streamer-Modus ist weg. Hauptmenü und Spiele sind immer zu sehen. Wer am PC nicht mitspielen will, tippt auf „Nicht am PC mitspielen“, dann fällt nur der Platz rechts weg."
 }

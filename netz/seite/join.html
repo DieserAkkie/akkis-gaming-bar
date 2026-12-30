@@ -128,7 +128,7 @@ body.warm::before{background:linear-gradient(#0a040700 6%,#0a040780 34%,#0a0407c
 #weg{position:fixed;inset:auto 0 0;z-index:9;background:#4a2080;color:#fff;text-align:center;padding:10px;font-size:16px}
 textarea{width:100%;font:inherit;font-size:19px;color:inherit;background:#0d0817;border:1px solid var(--line);border-radius:16px;padding:13px 16px;resize:none;-webkit-user-select:text;user-select:text}
 .wahlav{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.wahlav button{min-height:0;padding:3px;border-radius:50%;aspect-ratio:1}
-.farben{display:grid;grid-template-columns:repeat(10,1fr);gap:7px}.farben button{min-height:44px;padding:0;border-radius:12px}.farben button:not(#x){background:var(--f)}.farben button[aria-pressed=true]:not(#x){box-shadow:0 0 0 2px #0b0716,0 0 0 5px #fff}
+.farben{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}.farben button{min-height:44px;padding:0;border-radius:12px}.farben button:not(#x){background:var(--f)}.farben button[aria-pressed=true]:not(#x){box-shadow:0 0 0 2px #0b0716,0 0 0 5px #fff}
 .regeln{margin:0;padding-left:1.3em;display:grid;gap:9px;text-align:left}details{text-align:left;border:1px solid var(--line);border-radius:18px;background:#100a20d9;padding:0 16px}summary{min-height:52px;display:flex;align-items:center;font-weight:650;cursor:pointer}details>*:last-child{margin-bottom:16px}
 .dabei{display:flex;flex-wrap:wrap;gap:10px 8px;justify-content:center}.dabei>div{width:62px;font-size:12px;font-weight:600;line-height:1.25;position:relative}.dabei .av{width:44px;margin:0 auto 3px;border-radius:50%}.dabei b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dabei span{color:var(--dim)}.dabei .fort{opacity:.45}.dabei .dran .av{box-shadow:0 0 0 3px var(--bone)}.dabei .opfer .av{box-shadow:0 0 0 3px #ff5a4d}.dabei .ok .av{box-shadow:0 0 0 3px #46d07e}
 .dabei .was{display:flex;justify-content:center;align-items:center;gap:4px;color:#fff}.dabei .trommel{width:19px;height:19px}.herzen{display:inline-flex;gap:1px;flex-wrap:wrap}.herzen svg{width:10px;height:10px}
@@ -142,10 +142,12 @@ textarea{width:100%;font:inherit;font-size:19px;color:inherit;background:#0d0817
 .unten{position:sticky;bottom:0;z-index:2;display:grid;gap:8px;padding:12px 0 2px;margin-bottom:-2px;background:linear-gradient(transparent,#090512 18%)}
 #app .unten button:not(.go):not(.luege){background-color:#1a1230;min-height:48px;padding-block:4px}.seg{display:flex;gap:8px}.seg button{flex:1}
 .wer{display:flex;gap:7px;align-items:center;position:absolute;left:12px;bottom:7px;font-size:14px}.wer .av{width:24px}
+.kfrei{position:fixed;left:12px;right:12px;top:62px;z-index:4;max-width:560px;margin:auto;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:18px;background:#2b1d05f7;border:1px solid #ffc53d;text-align:left;font-weight:650}.kfrei .krone{width:28px;flex:none}.kfrei span{flex:1}#app .kfrei button{width:auto;min-height:44px;padding:6px 14px}
+#gm details.panel summary{font-weight:750;font-size:19px;cursor:pointer}
 /* Lügentisch */
 .ltisch{position:relative;border-radius:50% 50% 22px 22px/70px 70px 22px 22px;padding:18px 14px 12px;display:grid;gap:6px;justify-items:center;background:radial-gradient(70% 60% at 50% 0,rgba(255,226,168,.38),transparent 80%),radial-gradient(#23805a,#0d3523);border:9px solid #7a3f1b;box-shadow:inset 0 0 0 2px #e0a658,inset 0 0 40px #0008,0 -2px 0 #f3c27e,0 18px 34px #000a}.ltisch h1{font-size:27px}
 .lbuehne{position:relative;display:grid;justify-items:center;height:96px;margin:-8px 0 -26px}.lbuehne .gst{height:96px;width:110px}.lbuehne .ruf{position:absolute;z-index:2;left:calc(50% + 44px);top:16px;background:#fff;color:#1a0f14;font-weight:850;font-size:17px;line-height:1.05;border-radius:14px;padding:8px 12px;max-width:42%;box-shadow:0 6px 16px #0009}.lbuehne .ruf::after{content:"";position:absolute;right:98%;top:12px;border:8px solid transparent;border-right-color:#fff}.lbuehne.licht::before{content:"";position:absolute;inset:-70px 20% 0;background:linear-gradient(180deg,#fff7,#ffd9a800);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)}.lbuehne.licht .gst{animation:zitter .16s linear infinite}@keyframes zitter{50%{transform:translateX(2px)}}.lbuehne.tot .gst{filter:grayscale(1) brightness(.5);transform:rotate(14deg)}
-.lreihe{display:flex;justify-content:center;gap:2px}.lreihe>div{flex:0 1 68px;min-width:0;display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:700}.lreihe .gst{height:42px;width:100%}.lreihe b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:7px;padding:1px 5px}.lreihe .dran b{background:#ffe2a8;color:#241203}.lreihe .opfer b{background:#ff5a4d}.lreihe .raus{opacity:.35;filter:grayscale(1)}.lreihe .was{display:flex;align-items:center;gap:3px}.lreihe .trommel{width:17px;height:17px}.lreihe .herzen{display:inline-flex;gap:1px;flex-wrap:wrap}.lreihe .herzen svg{width:9px;height:9px}
+.lreihe{display:flex;justify-content:center;gap:2px}.lreihe>div{flex:0 1 68px;min-width:0;display:grid;justify-items:center;gap:2px;font-size:11px;font-weight:700}.lreihe .gst{height:42px;width:100%}.lreihe b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-radius:7px;padding:1px 5px}.lreihe .dran b{background:#ffe2a8;color:#241203}.lreihe .opfer b{background:#ff5a4d}.lreihe .raus{opacity:.35;filter:grayscale(1)}.lreihe .was{display:flex;align-items:center;gap:3px}.lreihe .trommel{width:17px;height:17px}.lreihe .herzen{display:inline-flex;gap:1px;flex-wrap:wrap}.lreihe.viele{flex-wrap:wrap;gap:4px 2px}.lreihe.viele>div{flex:0 0 calc(16.6% - 2px);position:relative;gap:1px}.lreihe.viele .gst{height:30px;transform:translateX(-9px)}.lreihe.viele .was{position:absolute;right:0;top:5px;gap:2px}.lreihe.viele .was:has(.herzen){width:20px;flex-wrap:wrap;top:0}.lreihe.viele .trommel{width:15px;height:15px}.lreihe .herzen svg{width:9px;height:9px}
 .reiheK{display:flex;gap:9px;justify-content:center}.reiheK .p{width:54px}.reiheK .ok{box-shadow:0 0 0 3px #46d07e}.reiheK .falsch{box-shadow:0 0 0 3px #ff5a4d}.ltisch .gr{width:104px}.ltisch .gr .trommel{width:104px;height:104px}.gr.lauf .trommel{animation:trommel 1.400s cubic-bezier(.12,.7,.2,1) both}@keyframes trommel{from{transform:rotate(-1080deg)}}.ltisch .gr .herzen{flex-wrap:nowrap;justify-content:center;width:100%}.ltisch .gr .herzen svg{width:32px;height:32px}
 .faecher{display:flex;justify-content:center;padding:20px 0 0}.faecher button{all:unset;cursor:pointer;width:23%;max-width:104px;margin:0 -2.900%;transition:transform .25s var(--soft);transform:translateY(calc(var(--b)*var(--b)*4px)) rotate(calc(var(--b)*5deg));transform-origin:50% 120%}.faecher button[aria-pressed=true]{transform:translateY(-20px) rotate(calc(var(--b)*5deg))}.faecher button[aria-pressed=true] .p{box-shadow:0 0 0 4px #ffb04a,0 0 30px #ff9a3c}.faecher button:focus-visible .p{outline:3px solid var(--bone)}
 button.luege:not(#x){background:linear-gradient(135deg,#ff4d3d,#c9184a);border:0;color:#fff;border-radius:999px;min-height:60px;font-size:18px;font-weight:750;box-shadow:inset 0 1px 0 #ffffff80,0 12px 30px #0009}
@@ -344,10 +346,18 @@ button.werk{all:unset;cursor:pointer;display:block;border-radius:20px}button.wer
 @media(orientation:portrait){.acttheater,.acttheater.zeichnen.laeuft{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1.3fr) minmax(0,1fr)}.acttheater>.actgross,.acttheater>.actmal{grid-column:1/-1;grid-row:1}.acttheater.zug{grid-template-columns:1fr;grid-template-rows:minmax(0,.7fr) minmax(0,1.6fr)}}
 @media(prefers-reduced-motion:reduce){.actsolo .gst,.actbild svg{animation:none!important}.actchor .ruf{animation:none;opacity:1;transform:translateX(-50%)}}
 @media(max-height:760px) and (orientation:landscape){.actl.voll{gap:3px 6px}.actl.voll span{display:none}.actl.voll>div{padding-block:3px;min-height:0}.actl.voll b{font-size:13px;line-height:1.15}}
+
+/* Elf und zwölf Leute */
+@media(orientation:landscape){.galerie.ganzviel{width:min(100%,calc(var(--vh)*150))!important;gap:10px 18px}.fragebox .antworten.dicht{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.antworten.dicht .antw{font-size:clamp(13px,calc(var(--vw)*1.250),18px)!important}.antworten.dicht .bf{font-size:clamp(11px,calc(var(--vw)*.95),14px);gap:2px 5px}.antworten.dicht .bf .av{width:1.5em}.antworten.dicht .bf em{display:none}
+.saloon.voll{--h:min(calc(var(--vh)*31),calc(var(--vw)*165/var(--n)))}.saloon.voll .sfig{width:calc(var(--b)*1.3)}
+.deckteams.eins .dl:has(>:nth-child(8)){grid-template-columns:1fr 1fr;display:grid;gap:7px 10px}
+@media(max-height:700px){.werkbank:has(.antworten>:nth-child(10)) .kopfn b{display:none}.werkbank:has(.antworten>:nth-child(10)) .antw{min-height:0!important;padding-block:3px!important}}
+@media(max-height:700px) and (orientation:landscape){.galerie.ganzviel{width:min(100%,calc(var(--vh)*96))!important;gap:6px 14px}.galerie.ganzviel b.gt{font-size:11.5px;padding:2px 5px}}
 }/* .buehne ist selbst .skala, die Regel aus tafel.css greift verschachtelt nur für Kinder */.buehne.skala{--vw:calc(1vw/var(--z));--vh:calc(1vh/var(--z))}.buehne.skala>*{zoom:var(--z)}
 </style></head><body>
 <main id="app"></main><div id="pause" hidden><h1>Pause</h1><p class="dim" id="pt"></p><div id="pg"></div></div><div id="gm" role="dialog" aria-label="Gamemaster" hidden></div><div id="weg" role="status" hidden>Verbindung weg. Ich versuche es weiter …</div>
-<script>const PROJEKT={"name": "Akkis Gaming Bar", "paket": "de.akki.gamingbar", "version": "1.7.0", "adresse": "https://akkis-gaming-bar.show-36t6q.workers.dev", "github": "DieserAkkie/akkis-gaming-bar", "stimme": ["/ton/stimme-saetze.bin?v=c1924968", "/ton/stimme-fragen.bin?v=2a6ba7a1", "/ton/stimme-antworten.bin?v=4596053e"]};</script>
+<script>const PROJEKT={"name": "Akkis Gaming Bar", "paket": "de.akki.gamingbar", "version": "1.8.0", "adresse": "https://akkis-gaming-bar.show-36t6q.workers.dev", "github": "DieserAkkie/akkis-gaming-bar", "stimme": ["/ton/stimme-saetze.bin?v=c1924968", "/ton/stimme-fragen.bin?v=2a6ba7a1", "/ton/stimme-antworten.bin?v=4596053e"]};</script>
 <script>/* Verbindung auf dem Handy. Dieselbe Seite läuft über Cloudflare (WebSocket) und direkt vom Tablet (EventSource).
    HANDY.start({zeige(m), weg(ja), raum(fehler)})   m = letzte Ansicht vom Tablet, weg = Verbindung unterbrochen,
                                                     raum = Raumcode fehlt oder ist falsch
@@ -460,7 +470,7 @@ return{text,leer:()=>!l.length&&!strich,fertig(){ende();return text()},vergiss()
 })();
 
 /* Bilder, die beide Spiele teilen: Avatare. Umriss mit heller Kante im Licht der Lampe. */
-const FARBEN=['#b06bff','#ff6b9d','#ffb04a','#4fd6b4','#5aa8ff','#ff7350','#c8e05a','#ff8ce8','#7fe3ff','#e8d3a8'];
+const FARBEN=['#b06bff','#ff6b9d','#ffb04a','#4fd6b4','#5aa8ff','#ff7350','#c8e05a','#ff8ce8','#7fe3ff','#e8d3a8','#46d255','#4d68ff'];
 const AVATARE=(()=>{
 const K='<path d="M50 24c-13 0-18 10-17 22 1 9 5 15 10 19v6c-14 4-27 9-29 29h72c-2-20-15-25-29-29v-6c5-4 9-10 10-19 1-12-4-22-17-22z"/>';
 return [
@@ -489,17 +499,19 @@ const morph=(a,b)=>{const n=[...b.childNodes];n.forEach((x,i)=>{const o=a.childN
   if(o.nodeType!==x.nodeType||o.nodeName!==x.nodeName||(x.nodeType===1&&(o.dataset.k!==x.dataset.k)))return o.replaceWith(x);
   if(x.nodeType!==1){if(o.data!==x.data)o.data=x.data;return}
   if(x.dataset.fix!==undefined&&o.dataset.fix===x.dataset.fix)return;
-  for(const t of [...o.attributes])if(!x.hasAttribute(t.name))o.removeAttribute(t.name);
+  for(const t of [...o.attributes])if(!x.hasAttribute(t.name)&&!(t.name==='open'&&o.nodeName==='DETAILS'))o.removeAttribute(t.name);
   for(const t of x.attributes)if(o.getAttribute(t.name)!==t.value)o.setAttribute(t.name,t.value);
   morph(o,x)});while(a.childNodes.length>n.length)a.lastChild.remove()};
 const setze=(el,html)=>{if(el._html===html)return;el._html=html;const t=document.createElement('template');t.innerHTML=html;morph(el,t.content)};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 /* Krone des Gamemasters */
 const KRONE='<svg class="krone" viewBox="0 0 40 30" aria-hidden="true"><path d="M4 27 1.500 8l9.500 7L20 2l9 13 9.500-7L36 27z" fill="#ffc53d" stroke="#6b3d00" stroke-width="2" stroke-linejoin="round"/><path d="M5 22.500h30" stroke="#d98a00" stroke-width="3"/><circle cx="20" cy="16.500" r="2.600" fill="#c9184a"/></svg>';
+/* Im Streamer-Modus kann niemand scrollen: Lange Regeln und viele Leute werden so weit verkleinert, bis alles passt */
+const PASSE=app=>{const h=app.querySelector('.sbild'),s=h&&h.lastElementChild;if(!s)return;for(const x of[s,h])x.style.zoom='';const eng=()=>app.scrollHeight>app.clientHeight+1||h.getBoundingClientRect().bottom>innerHeight+1;for(const x of[s,h])for(let z=.95;z>.45&&eng();z-=.05)x.style.zoom=z};
 
 /* Kurze Regeln und Einstellungen je Spiel. Werden auf Tablet und Handy gezeigt. */
 const INFO={
- bodenlos:{name:'Bodenlos',satz:'Die bodenloseste Antwort gewinnt.',spieler:'2 bis 10 Spieler, mit NPCs',regeln:[
+ bodenlos:{name:'Bodenlos',satz:'Die bodenloseste Antwort gewinnt.',spieler:'2 bis 12 Spieler, mit NPCs',regeln:[
   'Jeder hat zehn weiße Karten auf dem Handy. Reihum ist einer der Spielleiter.',
   'Auf der schwarzen Karte steht ein Satz mit einer Lücke. Alle anderen legen verdeckt die Antwort, die den Satz am schlimmsten zu Ende bringt.',
   'Die Antworten werden gemischt und einzeln vorgelesen. Niemand sieht, von wem sie sind.',
@@ -507,7 +519,7 @@ const INFO={
   'Gerichtsurteil: Einmal pro Runde darf der Spielleiter eine Antwort als zu langweilig ablehnen. Dann muss nachgelegt werden.',
   'Spezialkarten: zwei Antworten, freie Antwort zum Selberschreiben, Bodenlos mit zwei Punkten und 18+.',
   'Eine Karte geht zu weit? Wähle sie auf dem Handy aus und tippe auf „Karte sperren“. Sie kommt nicht wieder.']},
- luegentisch:{name:'Lügentisch',satz:'Jeder lügt. Wer fliegt auf?',spieler:'2 bis 10 Spieler',regeln:[
+ luegentisch:{name:'Lügentisch',satz:'Jeder lügt. Wer fliegt auf?',spieler:'2 bis 12 Spieler',regeln:[
   'Jede Runde gilt eine Karte: Ass, König oder Dame. Jeder bekommt fünf Karten.',
   'Wer dran ist, legt ein bis drei Karten verdeckt ab und behauptet damit, dass es die geforderten sind. Ob das stimmt, weiß nur er.',
   'Der Joker zählt immer als richtige Karte.',
@@ -515,7 +527,7 @@ const INFO={
   'War es gelogen, trifft es den Lügner. War es wahr, trifft es den, der gezweifelt hat.',
   'Revolver: Sechs Kammern, eine ist geladen. Mit jedem Versuch steigt das Risiko. Oder ihr spielt mit Leben.',
   'Wer keine Karten mehr hat, wird übersprungen. Hat nur noch einer Karten, muss er anzweifeln. Der Letzte am Tisch gewinnt.']},
- kontext:{name:'Aus dem Kontext',satz:'Verdreh, was andere gesagt haben.',spieler:'2 bis 10 Spieler, mit NPCs',regeln:[
+ kontext:{name:'Aus dem Kontext',satz:'Verdreh, was andere gesagt haben.',spieler:'2 bis 12 Spieler, mit NPCs',regeln:[
   'Jeder bekommt auf dem Handy eine eigene, harmlose Frage und schreibt eine Antwort.',
   'Die Antworten wandern weiter. Du bekommst die Aussage von jemand anderem und eine Formatkarte, zum Beispiel Schlagzeile, Dating-Profil oder Bewertung.',
   'Verdrehe die Aussage so, dass sie im neuen Zusammenhang möglichst peinlich oder absurd klingt.',
@@ -523,7 +535,7 @@ const INFO={
   'Alle stimmen ab, welche Verdrehung die beste ist. Die eigene kann man nicht wählen.',
   'Jede Stimme bringt einen Punkt. Die Verdrehung mit den meisten Stimmen bekommt einen dazu.',
   'Wer was verdreht hat, erfahrt ihr erst nach der Abstimmung.']},
- gelogen:{name:'Glatt gelogen',satz:'Eine Antwort stimmt. Der Rest ist von euch.',spieler:'2 bis 10 Spieler, mit NPCs',regeln:[
+ gelogen:{name:'Glatt gelogen',satz:'Eine Antwort stimmt. Der Rest ist von euch.',spieler:'2 bis 12 Spieler, mit NPCs',regeln:[
   'Auf dem Tisch steht eine schräge Frage. Sie ist echt, und die Antwort stimmt wirklich.',
   'Jeder erfindet auf seinem Gerät eine falsche Antwort, die möglichst echt klingt.',
   'Fällt dir nichts ein, tippe auf „Lüge für mich“.',
@@ -531,21 +543,21 @@ const INFO={
   'Wer die Wahrheit findet, bekommt zwei Punkte.',
   'Für jeden, der auf deine Lüge reinfällt, bekommst du einen Punkt.',
   'Bei der letzten Frage zählt alles doppelt.']},
- krickel:{name:'Krickelkunst',satz:'Malt Unsinn und erfindet falsche Titel.',spieler:'3 bis 10 Spieler, mit NPCs auch zu zweit',regeln:[
+ krickel:{name:'Krickelkunst',satz:'Malt Unsinn und erfindet falsche Titel.',spieler:'3 bis 12 Spieler, mit NPCs auch zu zweit',regeln:[
   'Jeder bekommt einen eigenen absurden Begriff und malt ihn mit dem Finger. Schreiben gilt nicht.',
   'Dann kommen die Bilder einzeln auf den Tisch. Alle außer dem Maler erfinden einen falschen Titel dafür.',
   'Alle Titel werden mit dem echten gemischt. Jeder tippt auf den, den er für echt hält.',
   'Wer den echten Titel findet, bekommt zwei Punkte. Der Maler bekommt für jeden davon einen Punkt.',
   'Für jeden, der auf deinen Titel reinfällt, bekommst du einen Punkt.',
   'NPCs hängen fertige Bilder auf.']},
- post:{name:'Stille Post',satz:'Schreiben, malen, raten, und alles geht schief.',spieler:'3 bis 10 Spieler, am besten ab 4 echten',regeln:[
+ post:{name:'Stille Post',satz:'Schreiben, malen, raten, und alles geht schief.',spieler:'3 bis 12 Spieler, am besten ab 4 echten',regeln:[
   'Jeder schreibt einen Satz, den man malen kann. Dann wandern alle Zettel gleichzeitig weiter.',
   'Du bekommst den Satz von jemand anderem und malst ihn.',
   'Der Nächste sieht nur dein Bild und schreibt auf, was darauf zu sehen ist. Das wird dann wieder gemalt, und so weiter.',
   'Am Ende läuft jede Kette groß über den Tisch, vom ersten Satz bis zum letzten Bild.',
   'Nach jeder Kette wählt jeder das Beste daran. Jede Stimme ist ein Punkt.',
   'NPCs können Bilder nicht erkennen und schreiben irgendetwas. Mit vier echten Leuten macht es am meisten Spaß.']},
- hochstapler:{name:'Der Hochstapler',satz:'Alle kennen das Wort. Einer tut nur so.',spieler:'3 bis 10 Spieler, am besten ab 4 echten',regeln:[
+ hochstapler:{name:'Der Hochstapler',satz:'Alle kennen das Wort. Einer tut nur so.',spieler:'3 bis 12 Spieler, am besten ab 4 echten',regeln:[
   'Alle sehen auf ihrem Gerät dasselbe geheime Wort. Nur der Hochstapler sieht bloß das Thema.',
   'Reihum gibt jeder einen kurzen Hinweis. Sitzt ihr zusammen, sagt ihn laut und tippt auf „Fertig“. Sitzt jemand woanders, stellt vor dem Start „Eintippen“ ein.',
   'Ist er zu deutlich, errät der Hochstapler das Wort. Ist er zu vage, macht ihr euch verdächtig.',
@@ -554,7 +566,7 @@ const INFO={
   'Wird der Hochstapler nicht eindeutig gewählt, bekommt er drei Punkte.',
   'Wird er erwischt, darf er das Wort raten. Liegt er richtig, bekommt er zwei Punkte, sonst bekommen alle anderen einen.',
   'Wer für den Hochstapler gestimmt hat, bekommt immer einen Punkt dazu.']},
- deckname:{name:'Deckname',satz:'Ein Wort, eine Zahl. Findet eure Leute.',spieler:'2 bis 10 Spieler, in Teams ab 4',regeln:[
+ deckname:{name:'Deckname',satz:'Ein Wort, eine Zahl. Findet eure Leute.',spieler:'2 bis 12 Spieler, in Teams ab 4',regeln:[
   'Auf dem Tisch liegen 25 Wörter. Manche sind Decknamen von Team Gold, manche von Team Lila, der Rest sind Gäste. Eines ist der Rausschmeißer, das schwarze Wort.',
   'Nur die beiden Chefs sehen auf ihrem Gerät, welches Wort zu wem gehört. Zeigt es niemandem!',
   'Der Chef gibt seinem Team einen Hinweis aus einem Wort und einer Zahl. „Wasser, 3“ heißt: Drei Wörter haben mit Wasser zu tun. Wörter, die noch offen auf dem Tisch liegen, sind verboten.',
@@ -562,7 +574,7 @@ const INFO={
   'Wer zuerst alle eigenen Wörter gefunden hat, gewinnt. Wer den Rausschmeißer aufdeckt, verliert sofort.',
   'Alle zusammen, auch zu zweit: Ein Chef kennt neun Wörter, die anderen müssen sie in wenigen Runden finden. Der Rausschmeißer beendet auch hier alles.',
   'NPCs werden nur Chef, wenn sonst kein Mensch zum Raten übrig bliebe. Ihre Hinweise stehen immer als Text auf dem Tisch.']},
- activity:{name:'Activity',satz:'Vorspielen, reden, malen, und die Zeit läuft.',spieler:'2 bis 10 Spieler, in Teams ab 4',regeln:[
+ activity:{name:'Activity',satz:'Vorspielen, reden, malen, und die Zeit läuft.',spieler:'2 bis 12 Spieler, in Teams ab 4',regeln:[
   'Zwei Teams treten an. Pro Zug ist eine Person dran und schafft in 60 Sekunden so viele Wörter wie möglich. Ihr Team rät laut.',
   'Pantomime: vorspielen, ohne ein Wort und ohne Geräusche. Reden: erklären, ohne das Wort selbst, Teile davon oder eines der verbotenen Wörter zu sagen.',
   'Wer dran ist, sieht das Wort auf dem eigenen Gerät. Das andere Team sieht es auch und passt auf. Wer rät, sieht nichts.',
@@ -603,7 +615,7 @@ const BLUFFKARTE=(()=>{
 const koepfe=(ids,o)=>ids.map(id=>`<span class="kopfn">${avatar(o.P(id))}<b>${o.N(id)}</b></span>`).join('');
 const fuss=(x,o)=>x.echt?`<div class="bf"><em>${o.wahr||'Die Wahrheit'}</em>${x.wer.length?`<span class="dim2">gewusst:</span>${koepfe(x.wer,o)}`:'<span class="dim2">Darauf kam niemand.</span>'}</div>`
  :`<div class="bf"><em>${x.von.length?'Gelogen von':'Gelogen von der Bar'}</em>${koepfe(x.von,o)}<span class="dim2">reingefallen:</span>${koepfe(x.wer,o)}</div>`;
-return{antwort:(x,o)=>`<${o.tu?'button':'div'} class="antw ${x.auf?x.echt?'echt':'luegt':''} ${o.cls||''}" ${o.tu||''} data-k="${esc(o.k||'')}${esc(x.t)}${x.auf?'!':''}">${o.nr===undefined?'':`<i class="nr">${'ABCDEFGHIJKL'[o.nr]||''}</i>`}<div class="at">${esc(x.t)}</div>${x.auf?fuss(x,o):o.eigen?'<div class="bf"><span class="dim2">Das ist deine eigene.</span></div>':''}</${o.tu?'button':'div'}>`}
+return{antwort:(x,o)=>`<${o.tu?'button':'div'} class="antw ${x.auf?x.echt?'echt':'luegt':''} ${o.cls||''}" ${o.tu||''} data-k="${esc(o.k||'')}${esc(x.t)}${x.auf?'!':''}">${o.nr===undefined?'':`<i class="nr">${'ABCDEFGHIJKLMNOP'[o.nr]||''}</i>`}<div class="at">${esc(x.t)}</div>${x.auf?fuss(x,o):o.eigen?'<div class="bf"><span class="dim2">Das ist deine eigene.</span></div>':''}</${o.tu?'button':'div'}>`}
 })();
 
 /* BODENLOS: wie Karten aussehen, für Tablet und Handy */
@@ -688,7 +700,7 @@ const kopf=(t,l)=>`<header class="kopf"><h2>${o.name()}</h2><span class="dim">Ru
 /* Wer ist schon fertig? */
 const warten=(t,ids,tut)=>`<div class="tresen${ids.length>7?' voll':''}" style="--n:${ids.length}">${ids.map(id=>`<div class="${t.fertig.includes(id)?'ok':''}" data-k="${id}">${gestalt(P(id),{lang:128})}<i class="glas"></i><b>${N(id)}</b><span>${!da(id)?'nicht da':t.fertig.includes(id)?'fertig':tut}</span></div>`).join('')}</div>`;
 const leiste=(t,f)=>`<footer class="leiste${t.reihe.length>6?' viele':''}">${t.reihe.map(id=>`<div class="sp ${da(id)?'':'weg'}" data-k="${id}">${avatar(P(id))}<div><b>${N(id)}</b><span class="${t.plus[id]&&f==='plus'?'plus':''}">${!da(id)?'nicht da':f==='plus'?t.plus[id]?'+'+t.plus[id]:'dabei':f&&t.fertig.includes(id)?f:'dabei'}</span></div><strong>${t.punkte[id]}</strong></div>`).join('')}</footer>`;
-const liste=(t,w)=>`<div class="antworten${t.opt.length>6?' eng':''}" style="--ze:${Math.ceil(t.opt.length/2)};--zd:${Math.ceil(t.opt.length/3)}">${t.opt.map((x,i)=>BLUFFKARTE.antwort(x,{P,N,nr:i,wahr:w,cls:(x.auf&&x.auf===t.i&&t.phase==='aufloesen'?'neu-d vorn':'')})).join('')}</div>`;
+const liste=(t,w)=>`<div class="antworten${t.opt.length>6?' eng':''}${t.opt.length>12?' dicht':''}" style="--ze:${Math.ceil(t.opt.length/2)};--zd:${Math.ceil(t.opt.length/(t.opt.length>12?4:3))}">${t.opt.map((x,i)=>BLUFFKARTE.antwort(x,{P,N,nr:i,wahr:w,cls:(x.auf&&x.auf===t.i&&t.phase==='aufloesen'?'neu-d vorn':'')})).join('')}</div>`;
 const von=(id,t='')=>`<div class="vons">${avatar(P(id))}<span>${t}${N(id)}</span></div>`;
 const teil=x=>x.bild?KRITZEL.svg(x.bild):`<div class="zettel">${esc(x.t)}</div>`;
 return{
@@ -698,15 +710,15 @@ return{
   return`<div class="tafel" data-k="gelogen">${kopf(t,k)}${m}${p==='schreiben'?'<div></div>':leiste(t,p==='ergebnis'?'plus':p==='waehlen'?'hat gewählt':'')}</div>`},
  krickel(t){const p=t.phase,k={malen:'Nicht länger warten',titel:'Nicht länger warten',waehlen:'Nicht länger warten',aufloesen:'Weiter',ergebnis:t.runde>=t.runden?'Zur Siegerehrung':'Nächste Runde'}[p];let m;
   if(p==='malen')m=`<div class="feld"><div class="mittig"><h1>Malt euren Begriff</h1><p>Jeder hat ${o.wo} einen anderen. Verratet ihn nicht. ${t.fertig.length} von ${t.soll} sind fertig.</p></div>${warten(t,t.reihe,'malt')}</div>`;
-  else if(p==='ergebnis'){const n=t.galerie.length,sp=n<=3?n:n<=4?2:n<=6?3:n<=8?4:5;m=`<div class="feld"><div class="mittig" style="padding-top:0"><h1>Eure Kunstwerke</h1></div><div class="galerie${n>4?' viel':''}" style="--sp:${sp};--br:${n===4?'min(100%,calc(var(--vh)*74))':n<3?'min(100%,calc(var(--vh)*120))':n>4&&n<7?'min(100%,calc(var(--vh)*108))':'100%'}">${t.galerie.map(x=>`<figure data-k="${x.von}">${KRITZEL.svg(x.bild)}<b class="gt">${esc(x.t)}</b>${von(x.von)}</figure>`).join('')}</div></div>`}
+  else if(p==='ergebnis'){const n=t.galerie.length,sp=n<=3?n:n<=4?2:n<=6?3:n<=8?4:n<=10?5:6;m=`<div class="feld"><div class="mittig" style="padding-top:0"><h1>Eure Kunstwerke</h1></div><div class="galerie${n>4?' viel':''}${n>10?' ganzviel':''}" style="--sp:${sp};--br:${n===4?'min(100%,calc(var(--vh)*74))':n<3?'min(100%,calc(var(--vh)*120))':n>4&&n<7?'min(100%,calc(var(--vh)*108))':'100%'}">${t.galerie.map(x=>`<figure data-k="${x.von}">${KRITZEL.svg(x.bild)}<b class="gt">${esc(x.t)}</b>${von(x.von)}</figure>`).join('')}</div></div>`}
   else m=`<div class="werkbank"><div class="bildrahmen">${KRITZEL.svg(t.bild,{lauf:true,k:'w'+t.runde+'x'+t.werk})}</div><div class="rechts">${von(t.maler,`Bild ${t.werk} von ${t.werke}, gemalt von `)}${p==='titel'?`<h1>Wie heißt dieses Bild?</h1><p>Erfindet ${o.wo} einen falschen Titel. ${t.fertig.length} von ${t.soll} sind fertig.</p>`:p==='waehlen'?`<h1>Welcher Titel ist echt? ${t.fertig.length} von ${t.soll}</h1>`:''}${t.opt.length?liste(t,'Der echte Titel'):''}</div></div>`;
   return`<div class="tafel" data-k="krickel">${kopf(t,k)}${m}${p==='malen'?'<div></div>':leiste(t,p==='ergebnis'?'plus':p==='titel'||p==='waehlen'?'fertig':'')}</div>`},
  post(t){const p=t.phase,arbeit=!t.teile,k=arbeit?'Nicht länger warten':'Weiter';let m;
   if(arbeit)m=`<div class="feld"><div class="mittig"><h1>${{anfang:'Schreibt einen Satz, den man malen kann',malen:'Malt, was auf eurem Zettel steht',schreiben:'Was ist auf dem Bild zu sehen?'}[p]}</h1><p>Schritt ${t.schritt} von ${t.schritte}. ${t.fertig.length} von ${t.reihe.length} sind fertig.</p></div>${warten(t,t.reihe,p==='malen'?'malt':'schreibt')}</div>`;
   else if(p==='zeigen'){const x=t.teile.at(-1),v=t.teile.at(-2),i=t.teile.length;m=`<div class="kork"><div class="weg3">${t.teile.map((y,j)=>`<span class="${j===i-1?'jetzt3':''}" data-k="w${j}">${avatar(P(y.von))}</span>`).join('<i>➜</i>')}</div><div class="kette${v?'':' eins'}" data-k="k${t.kette}s${i}">${v?`<div class="vorher">${v.bild?`<div class="bildrahmen">${teil(v)}</div>`:teil(v)}${von(v.von)}</div>`:''}<div class="jetzt${x.bild?'':' text neu-k'}">${x.bild?`<div class="bildrahmen">${KRITZEL.svg(x.bild,{lauf:true})}</div>`:teil(x)}${von(x.von,x.haus?'Die Bar ist eingesprungen für ':i===1?'Es begann mit ':x.bild?'gemalt von ':'geschrieben von ')}</div></div></div>`}
-  else{const n=t.teile.length,sp=n<=3?n:n<=4?2:n<=6?3:n<=8?4:5;m=`<div class="feld"><div class="mittig" style="padding-top:0"><h1>Was war das Beste daran?</h1><p>Wählt ${o.wo}. ${t.fertig.length} von ${t.reihe.length} haben gewählt.</p></div><div class="galerie${n>4?' viel':''}" style="--sp:${sp};--br:${n===4?'min(100%,calc(var(--vh)*70))':n>4&&n<7?'min(100%,calc(var(--vh)*102))':'100%'}">${t.teile.map((x,i)=>`<figure data-k="${i}">${teil(x)}${von(x.von)}</figure>`).join('')}</div></div>`}
+  else{const n=t.teile.length,sp=n<=3?n:n<=4?2:n<=6?3:n<=8?4:n<=10?5:6;m=`<div class="feld"><div class="mittig" style="padding-top:0"><h1>Was war das Beste daran?</h1><p>Wählt ${o.wo}. ${t.fertig.length} von ${t.reihe.length} haben gewählt.</p></div><div class="galerie${n>4?' viel':''}${n>10?' ganzviel':''}" style="--sp:${sp};--br:${n===4?'min(100%,calc(var(--vh)*70))':n>4&&n<7?'min(100%,calc(var(--vh)*102))':'100%'}">${t.teile.map((x,i)=>`<figure data-k="${i}">${teil(x)}${von(x.von)}</figure>`).join('')}</div></div>`}
   const h=kopf(t,k);return`<div class="tafel" data-k="post">${t.kette?h.replace(/Runde \d+ von \d+/,`Kette ${t.kette} von ${t.ketten}`):h}${m}${arbeit?'<div></div>':leiste(t,p==='liebling'?'hat gewählt':'')}</div>`},
- hochstapler(t){const p=t.phase,k={karte:'Los geht es',hinweis:'Überspringen',abstimmen:'Abstimmung beenden',raten:'Weiter',ergebnis:t.runde>=t.runden?'Zur Siegerehrung':'Nächstes Wort'}[p],n=t.sitz.length,sp=n<=4?2:n<=6?3:n<=8?4:5,F=t.falsch;
+ hochstapler(t){const p=t.phase,k={karte:'Los geht es',hinweis:'Überspringen',abstimmen:'Abstimmung beenden',raten:'Weiter',ergebnis:t.runde>=t.runden?'Zur Siegerehrung':'Nächstes Wort'}[p],n=t.sitz.length,sp=n<=4?2:n<=6?3:n<=8?4:n<=10?5:6,F=t.falsch;
   const[h,u]={karte:[`Thema: ${esc(t.thema)}`,`Seht euch ${o.wo} euer Wort an. Einer von euch kennt es nicht.`],hinweis:[t.dran?`${N(t.dran)} ${t.art==='laut'&&!P(t.dran).npc?'sagt':'gibt'} einen Hinweis`:'',`Thema: ${esc(t.thema)}. ${t.laeufe>1?`Durchgang ${t.lauf} von ${t.laeufe}. `:''}Nicht zu deutlich, der Hochstapler hört mit.`],abstimmen:['Wer blufft hier?',`Redet darüber und stimmt ${o.wo} ab. ${t.fertig.length} von ${n} haben gewählt.`],raten:[F?`Erwischt! ${N(F)} ist der Hochstapler`:'','Letzte Chance: Wer das Wort errät, bekommt trotzdem Punkte.'],
    ergebnis:[{frei:`${N(F)} kommt davon!`,geraten:`${N(F)} hat das Wort erraten!`,geloest:`${N(F)} kennt das Wort und gewinnt!`,verzockt:`${N(F)} hat sich verzockt`,gefasst:`${N(F)} ist aufgeflogen`}[t.aus],t.aus==='frei'?'Der Hochstapler hat euch alle getäuscht.':t.aus==='geloest'?`${N(F)} war der Hochstapler und hat das Wort selbst herausgefunden.`:t.aus==='verzockt'?`Der Hochstapler wollte lösen und sagte „${esc(t.tipp)}“.`:t.aus==='gefasst'&&t.tipp?`Der letzte Versuch war „${esc(t.tipp)}“.`:'']}[p];
   const st=id=>p==='ergebnis'||p==='raten'?Object.keys(t.stimmen).filter(x=>t.stimmen[x]===id):[];
@@ -741,7 +753,7 @@ return{
   return`<div class="tafel" data-k="deckname">${kopfz}<div class="deck t${p==='ergebnis'?t.sieg||'x':t.dran}${p==='ergebnis'&&t.grund==='raus'?' bums':''}"><div class="dkopf">${team('a')}<div class="dmitte"><h1>${h}</h1><p>${u}</p></div>${zus?runden:team('b')}</div>
   <div class="deckel">${t.felder.map((f,i)=>{const m=Object.keys(t.marken).filter(id=>t.marken[id]===i),x=f.auf||f.rest;return`<div class="bd ${x?'z'+x:''} ${f.auf?'zu neu-d':''} ${L&&L.i===i?'vorn':''} ${f.w.length>10?'lang':''}" data-k="w${t.runde}x${i}${f.auf?'a':''}" style="--r:${((i*37%11)-5)*.16}deg"><span class="foto">${DECK.figur(x||'?',(i*7+(i/5|0)*2)%5)}</span>${x?DECK.zeichen(x):''}<b>${esc(f.w)}</b>${m.length?`<span class="mk">${m.map(id=>avatar(P(id))).join('')}</span>`:''}</div>`}).join('')}</div></div><div></div></div>`},
  bodenlos(t){
-  const l=N(t.leiter),w=t.antworten,n=t.phase==='legen'?t.reihe.length-1:w.length,sp=n<=4?n<3?3:n:n<=6?3:n<=8?4:5,ze=Math.ceil(n/sp),sieg=w.find(a=>a.sieg),zuletzt=w[t.zuletzt];
+  const l=N(t.leiter),w=t.antworten,n=t.phase==='legen'?t.reihe.length-1:w.length,sp=n<=4?n<3?3:n:n<=6?3:n<=8?4:n<=10?5:6,ze=Math.ceil(n/sp),sieg=w.find(a=>a.sieg),zuletzt=w[t.zuletzt];
   const [h,u,k]={legen:[t.schwarz.typ==='frei'?'Schreibt eure Antwort':'Legt eure Antwort',`${l} ist Spielleiter${o.stimme()?'':P(t.leiter).npc?'. Lest die Karte laut vor':' und liest die Karte vor'}. ${t.fertig.length} von ${n} haben gelegt.`,'Nicht länger warten'],
    lesen:[o.stimme()===2?'Eure Antworten':`${l} ${P(t.leiter).npc?'deckt auf':'liest vor'}`,P(t.leiter).npc?`${l} deckt eine Antwort nach der anderen auf.${o.stimme()===2?'':' Lest sie laut vor.'}`:`Der Spielleiter deckt ${o.wo} eine Antwort nach der anderen auf.`,'Nächste Antwort'],waehlen:[`${l} entscheidet`,'Welche Antwort war am bodenlosesten?','Runde überspringen'],
    nachlegen:['Gerichtsurteil: zu langweilig!','Jemand muss eine neue Antwort legen. Wer, bleibt geheim.','Ohne neue Antwort weiter'],ergebnis:[sieg?`${N(sieg.von)} gewinnt die Runde`:'',sieg?(t.schwarz.typ==='boden'?'Zwei Punkte für diese Bodenlos-Karte.':'Ein Punkt.'):'','Nächste Runde']}[t.phase];
@@ -764,7 +776,7 @@ return{
   if(p==='folge')z=`<div class="gross neu-a" data-k="fo">${t.strafe==='leben'?LKARTE.herzen(O.leben,t.leben):LKARTE.trommel(O.schuss,t.tot)}</div><h1 class="${t.tot?'boese':''}" data-k="f1">${t.tot?(t.strafe==='leben'?'Kein Leben mehr':'Peng!'):t.strafe==='leben'?'Ein Leben weg':'Klick.'}</h1><p data-k="f2">${t.tot?`${N(t.opfer)} ist raus.`:t.strafe==='leben'?`${N(t.opfer)} hat noch ${O.leben}.`:`${N(t.opfer)} lebt noch.`}</p>`;
   return`<div class="tafel" data-k="luegentisch">${kopf(t,p==='zug'?'Zug überspringen':'Weiter')}<div class="saloon ph-${p} ${n>7?'voll':''} ${p==='folge'&&t.tot?'peng':''}" style="--n:${n}"><div class="sreihe">${leute}</div><div class="filz"></div><div class="sreihe vorne">${namen}</div><div class="lmitte">${z}</div></div><div></div></div>`},
  kontext(t){
-  const w=t.werke,n=w.length,sp=n<=3?3:n<=4?2:n<=6?3:n<=8?4:5,ze=Math.ceil(n/sp),b=w.filter(x=>x.sieg);
+  const w=t.werke,n=w.length,sp=n<=3?3:n<=4?2:n<=6?3:n<=8?4:n<=10?5:6,ze=Math.ceil(n/sp),b=w.filter(x=>x.sieg);
   const [h,u,k]={fragen:['Beantwortet eure Frage',`Jeder hat eine andere Frage ${o.wo}. Antwortet ganz normal.`,'Nicht länger warten'],verdrehen:['Reißt es aus dem Zusammenhang','Ihr habt die Aussage von jemand anderem bekommen. Verdreht sie.','Nicht länger warten'],
    zeigen:[`Verdrehung ${t.i+1} von ${t.anzahl}`,'','Weiter'],abstimmen:['Welche Verdrehung ist die beste?',`Stimmt ${o.wo} ab. ${t.fertig.length} von ${t.reihe.length} haben gewählt.`,'Abstimmung beenden'],ergebnis:[b.length===1?`${N(b[0].von)} gewinnt die Runde`:b.length?'Gleichstand!':'Keine Stimmen','',t.runde>=t.runden?'Zur Siegerehrung':'Nächste Runde']}[t.phase];
   const wer=x=>x.wer?`gesagt von ${N(x.wer)}`:'';
@@ -798,8 +810,10 @@ function steuern(g,t){const aufst=t.phase==='teams'&&t.modus==='teams',ex=g.ex.f
 function leute(g){const im=g.ort==='spiel';return teil('le','Leute',`${im||g.ort==='ende'?`<p class="dim small">${g.punkte?'Punkte änderst du mit Plus und Minus. ':''}Tippe auf einen Namen für mehr.</p>`:''}${Object.keys(V.leute).map(id=>{const p=L(id),auf=wen===id,ich=id===V.ich,ex=im?g.ex.filter(x=>x[2]?.includes(id)):[];
  const mehr=auf?ex.map(([k,b])=>K('ex',b,{'data-x':k,'data-id':id})).join('')+(p.npc||ich?'':K('krone','Krone weitergeben',{'data-id':id}))+(ich?K('nur',g.nur?'Wieder mitspielen':'Nur leiten, nicht mitspielen',{'data-v':!g.nur}):S('raus','Aus der Bar nehmen',{'data-id':id})):'';
  return`<div class="gperson ${p.da?'':'fort'}" data-k="${id}"><div class="gz">${K('wer',`<span class="ga">${avatar(p)}${p.gm?KRONE:''}</span><b>${N(id)}</b>${p.da?p.gm===2?'<small>leitet nur</small>':'':'<small>nicht verbunden</small>'}`,{class:'gname','data-id':id,'aria-expanded':auf})}${g.punkte&&g.punkte[id]!==undefined?`${K('punkt','−',{'data-id':id,'data-v':-1,'aria-label':`Ein Punkt weniger für ${N(id)}`,disabled:!g.punkte[id]})}<strong>${g.punkte[id]}</strong>${K('punkt','+',{'data-id':id,'data-v':1,'aria-label':`Ein Punkt mehr für ${N(id)}`})}`:''}</div>${mehr?`<div class="gmehr">${mehr}</div>`:''}</div>`}).join('')}`)}
+function klang(g){const t=g.ton,z=(k,n,l)=>`<div class="gopt" data-k="${k}"><span>${n}</span><div class="seg">${l.map(([v,b])=>K('ton',b,{'data-o':k,'data-v':v,'aria-pressed':t[k]===v})).join('')}</div></div>`,ja=[['1','An'],['0','Aus']];
+ return`<details class="panel" data-k="kl"><summary>Ton und Erzähler</summary>${z('ton','Ton',ja)}${t.ton==='1'?z('erz','Erzähler',ja)+z('musik','Barmusik',[['2','Normal'],['1','Leise'],['0','Aus']])+(t.erz==='1'?z('vorlesen','Selbst geschriebene Texte vorlesen',ja):''):''}</details>`+(g.strom&&g.ort!=='spiel'?teil('str','',S('strom','Streamer-Modus beenden')):'')}
 function html(){const g=V.gm,o=g.ort,fuss=o==='lobby'||o==='ende'?`<div class="gfuss">${g.fehlt?`<p>${g.fehlt}</p>`:''}${K('start',o==='ende'?'Noch eine Partie':'Spiel starten',{class:'go',disabled:!!g.fehlt})}</div>`:'';
- return`<div class="gkopf">${KRONE}<h1>Gamemaster</h1>${K('zu','Schließen')}</div>`+(o==='spiel'?steuern(g,V.t)+leute(g)+teil('en','',S('ende','Partie beenden')):o==='lobby'?spiele(g)+einstellungen(g)+leute(g):spiele(g)+leute(g))+fuss}
+ return`<div class="gkopf">${KRONE}<h1>Gamemaster</h1>${K('zu','Schließen')}</div>`+(o==='spiel'?steuern(g,V.t)+leute(g)+klang(g)+teil('en','',S('ende','Partie beenden')):o==='lobby'?spiele(g)+einstellungen(g)+leute(g)+klang(g):spiele(g)+leute(g)+klang(g))+fuss}
 function zeichne(){if(zug?.los)return;const da=offen&&!!V?.gm&&V.scr!=='name';el.hidden=!da;document.body.classList.toggle('gmauf',da);if(!da){wo='';return}setze(el,html().replace(/(id="|url\(#)g(\d)/g,'$1gm$2'));/* eigene Kennungen für die Farbverläufe, die der Seite darunter sind vielleicht gerade versteckt */const w=[V.gm.ort,V.gm.spiel,V.t?.phase==='teams'].join();if(w!==wo){if(wo.split(',')[0]!==V.gm.ort||V.t?.phase==='teams')el.scrollTop=0;wo=w}}
 const schick=(a,m={})=>sende({t:'gm',a,k:V.gm.k,...m});
 /* Der Zug ist sofort zu sehen, das Tablet bestätigt ihn gleich danach */
@@ -807,7 +821,7 @@ function setz(id,x,chef){const t=V.t,y=t.teams.a.includes(id)?'a':'b';wahl='';if
  if(y!==x){t.teams[y]=t.teams[y].filter(q=>q!==id);t.teams[x]=[...t.teams[x],id];if(t.chef?.[y]===id)t.chef[y]=''}if(chef&&t.chef&&t.teams[x].length>1)t.chef[x]=id;zeichne();schick('team',{id,x,chef:!!chef})}
 const TUT={zu(){offen=false},wer(b){wen=wen===b.dataset.id?'':b.dataset.id},
  spiel(b){schick('spiel',{v:b.dataset.v})},opt(b){schick('opt',{o:b.dataset.o,v:JSON.parse(b.dataset.v)})},npc(b){schick('npc',{v:+b.dataset.v})},
- start(){offen=['deckname','activity'].includes(V.gm.spiel);schick('start')}/* bei Spielen mit Teams geht es hier gleich mit dem Einteilen weiter */,weiter(){schick('weiter')},pause(){schick('pause')},zeit(b){schick('zeit',{v:+b.dataset.v})},ende(){schick('ende')},
+ start(){offen=['deckname','activity'].includes(V.gm.spiel);schick('start')}/* bei Spielen mit Teams geht es hier gleich mit dem Einteilen weiter */,weiter(){schick('weiter')},pause(){schick('pause')},zeit(b){schick('zeit',{v:+b.dataset.v})},ende(){schick('ende')},ton(b){schick('ton',{o:b.dataset.o,v:b.dataset.v})},strom(){schick('strom',{v:false})},
  punkt(b){schick('punkt',{id:b.dataset.id,v:+b.dataset.v})},ex(b){schick('ex',{x:b.dataset.x,...(b.dataset.id?{id:b.dataset.id}:{})})},
  mischen(){wahl='';schick('mischen')},hin(b){setz(wahl,b.dataset.x,!!b.dataset.c)},raus(b){wen='';schick('raus',{id:b.dataset.id})},krone(b){wen='';schick('krone',{id:b.dataset.id})},nur(b){schick('nur',{v:b.dataset.v==='true'})}};
 el.addEventListener('click',e=>{const b=e.target.closest('[data-gm]');if(!b||b.disabled||!V?.gm)return;const s=b.dataset.sicher;
@@ -861,7 +875,7 @@ const zuschauer='<p class="info">Du schaust zu. In der nächsten Partie bist du 
 const MASTER=GAMEMASTER({sende:m=>HANDY.sende(m)});
 const ANSICHT={
  name:m=>maske(m.fehler),
- lobby(m){const s=m.spiel;return`${avatarGross()}<h1>Hallo ${NN(m.ich)}!</h1>${MASTER.knopf(1)}<p>${s?`Gleich geht es los mit <b>${INFO[s].name}</b>. ${INFO[s].satz}`:`Du sitzt an der Bar. ${PC?'Such links ein Spiel aus.':WO()+' wird gerade ein Spiel ausgesucht.'}`}</p>${m.modus==='eskaliert'?'<p class="bad">Achtung, Modus 18+: Hier wird es derb und sexuell.</p>':''}${dabei(Object.keys(m.leute),id=>['',L(id).gm?`<span class="kr">${KRONE}</span>`:''])}${s?`<details data-k="r${s}"><summary>So wird gespielt</summary>${regelText(s)}</details>`:''}<button data-tu="profil">Name und Avatar ändern</button>${PC?'':`<button data-tu="hoeren" aria-pressed="${hoert}">${m.b?(hoert?'Ton läuft auf diesem Gerät':'Ton auch auf diesem Gerät hören'):hoert?'Erzähler läuft auf diesem Handy':'Erzähler auch auf diesem Handy hören'}</button><p class="dim small">${m.b?'Gut, wenn du woanders sitzt. Neben dem PC schaltest du ihn besser aus.':'Gut, wenn du nicht am Tisch sitzt.'}</p>`}`},
+ lobby(m){const s=m.spiel;return`${avatarGross()}<h1>Hallo ${NN(m.ich)}!</h1>${MASTER.knopf(1)}<p>${s?`Gleich geht es los mit <b>${INFO[s].name}</b>. ${INFO[s].satz}`:`Du sitzt an der Bar. ${PC?'Such links ein Spiel aus.':m.s?m.gm?'Tippe auf die Krone und such ein Spiel aus.':MASTERNAME()+' sucht gerade ein Spiel aus.':WO()+' wird gerade ein Spiel ausgesucht.'}`}</p>${m.modus==='eskaliert'?'<p class="bad">Achtung, Modus 18+: Hier wird es derb und sexuell.</p>':''}${dabei(Object.keys(m.leute),id=>['',L(id).gm?`<span class="kr">${KRONE}</span>`:''])}${s?`<details data-k="r${s}"><summary>So wird gespielt</summary>${regelText(s)}</details>`:''}<button data-tu="profil">Name und Avatar ändern</button>${PC?'':`<button data-tu="hoeren" aria-pressed="${hoert}">${m.b?(hoert?'Ton läuft auf diesem Gerät':'Ton auch auf diesem Gerät hören'):hoert?'Erzähler läuft auf diesem Handy':'Erzähler auch auf diesem Handy hören'}</button><p class="dim small">${m.b?'Gut, wenn du woanders sitzt. Neben dem PC schaltest du ihn besser aus.':'Gut, wenn du nicht am Tisch sitzt.'}</p>`}`},
  ende(m){const r=m.rang.filter(x=>m.leute[x.id]),pl=x=>x.wert===undefined?r.indexOf(x)+1:r.findIndex(y=>y.wert===x.wert)+1,ich=r.find(x=>x.id===m.ich),i=ich?pl(ich)-1:-1,gleich=r.filter(x=>pl(x)===1).length>1;return`${r.length>1?`<div class="podh">${[1,0,2].filter(q=>r[q]).map(q=>`<div class="${pl(r[q])===1?'eins':''}">${gestalt(L(r[q].id),{lang:150})}<i class="p${pl(r[q])}">${m.fazit&&!r[0].wert?'':pl(r[q])}<b>${NN(r[q].id)}</b></i></div>`).join('')}</div>`:avatarGross(r[0]?.id)}<h1>${m.fazit?m.fazit:gleich?'Gleichstand!':r[0]?(r[0].id===m.ich?'Du gewinnst!':NN(r[0].id)+' gewinnt'):'Vorbei'}</h1>${i>0||gleich&&i===0?`<p>Du bist auf Platz ${i+1}.</p>`:''}<section class="panel">${r.map((x,n)=>`<div class="chip">${`<b style="flex:none;width:1.6em">${m.fazit&&!r[0].wert?'':pl(x)+'.'}</b>`}<b style="text-align:left">${NN(x.id)}</b><span class="dim">${x.wert===undefined?'':x.wert+(x.wert===1?' Punkt':' Punkte')}&nbsp;&nbsp;</span></div>`).join('')}</section>${MASTER.knopf(1)||`<p class="dim">${PC?'Links':WO()} könnt ihr noch eine Partie starten.</p>`}`},
  bodenlos(m){const t=m.t,h=m.h,l=NN(t.leiter),sieg=t.antworten.find(a=>a.sieg),zu=t.antworten[t.zuletzt];
   let o=oben(t,`Runde ${t.runde}`)+(OHNE?'':BKARTE.schwarz(t.schwarz,{antwort:(sieg||zu)?.t})),u='';
@@ -889,7 +903,7 @@ const ANSICHT={
   if(t.phase==='folge')z=`<div class="gr" data-k="g2">${t.strafe==='leben'?LKARTE.herzen(O.leben,t.leben):LKARTE.trommel(O.schuss,t.tot)}</div><h1>${t.tot?(t.strafe==='leben'?'Kein Leben mehr':'Peng!'):t.strafe==='leben'?'Ein Leben weg':'Klick.'}</h1><p>${t.tot?(ichO?'Du bist raus.':NN(t.opfer)+' ist raus.'):ichO?'Glück gehabt.':NN(t.opfer)+' ist noch dabei.'}</p>`;
   /* Wer gerade wichtig ist, sitzt groß hinter dem Tisch: der letzte Spieler, der etwas behauptet hat, oder wer abdrücken muss */
   const F=O?t.opfer:A?A.von:t.dran,ruf=t.phase==='zug'&&A?`„${LKARTE.ansage(A.n,t.ziel)}!“`:t.phase==='aufdecken'?A.wahr?'„Von wegen!“':'„Mist.“':t.phase==='folge'&&!t.tot?'„Puh!“':'',fig=F&&t.phase!=='aufdecken'?F:A?A.von:F;
-  let o=oben(t,`Runde ${t.runde}`)+(OHNE?'':`<div class="lreihe">${t.reihe.map(id=>{const s=t.sp[id];return`<div class="${id===t.dran?'dran ':''}${id===t.opfer?'opfer ':''}${s.raus?'raus ':''}" data-k="${id}">${gestalt(L(id),{lang:104})}<b>${NN(id)}</b><span class="was">${s.raus?'raus':`${t.strafe==='leben'?LKARTE.herzen(s.leben,t.leben):LKARTE.trommel(s.schuss)}${s.n}`}</span></div>`}).join('')}</div><div class="lbuehne ${t.phase==='strafe'?'licht':''} ${t.tot?'tot':''}" data-k="lb${fig}">${gestalt(L(fig),{lang:112})}${ruf?`<span class="ruf">${ruf}</span>`:''}</div><div class="ltisch">${z}</div>`);
+  let o=oben(t,`Runde ${t.runde}`)+(OHNE?'':`<div class="lreihe${t.reihe.length>7?' viele':''}">${t.reihe.map(id=>{const s=t.sp[id];return`<div class="${id===t.dran?'dran ':''}${id===t.opfer?'opfer ':''}${s.raus?'raus ':''}" data-k="${id}">${gestalt(L(id),{lang:104})}<b>${NN(id)}</b><span class="was">${s.raus?'raus':`${t.strafe==='leben'?LKARTE.herzen(s.leben,t.leben):LKARTE.trommel(s.schuss)}${s.n}`}</span></div>`}).join('')}</div><div class="lbuehne ${t.phase==='strafe'?'licht':''} ${t.tot?'tot':''}" data-k="lb${fig}">${gestalt(L(fig),{lang:112})}${ruf?`<span class="ruf">${ruf}</span>`:''}</div><div class="ltisch">${z}</div>`);
   if(!h)return o+zuschauer;if(h.raus)return o+'<p class="info">Du bist ausgeschieden. Schau zu, wer sich noch um Kopf und Kragen lügt.</p>';
   if(t.phase==='zug'){o+=`<p class="info">${!h.dran?(h.hand.length?`${NN(t.dran)} ist dran.`:'Du hast keine Karten mehr und bist sicher, bis jemand zweifelt.'):h.muss?'Nur du hast noch Karten. Du musst anzweifeln!':`Du bist dran. ${h.luege?'Glauben oder zweifeln?':'Leg ein bis drei Karten.'}`}</p>`;
    const mitte=(h.hand.length-1)/2;o+=`<div class="faecher">${h.hand.map((k,i)=>`<button data-tu="blatt" data-v="${i}" data-k="${t.runde}b${i}${k}${h.hand.length}" style="--b:${i-mitte}" aria-label="${LKARTE.NAME[k]}" aria-pressed="${W.includes(i)}" ${h.dran&&!h.muss?'':'disabled'}>${LKARTE.vorn(k)}</button>`).join('')}</div>`;
@@ -984,10 +998,11 @@ const ANSICHT={
   if(t.phase==='abstimmen'){const durch=h.stimme!==null;o+=`<p class="info">${durch?'Deine Stimme zählt. Wir warten auf die anderen.':'Welche Verdrehung ist die beste?'}</p><div class="werke">${t.werke.map((w,i)=>`<button class="werk" data-tu="wahl1" data-v="${i}" data-k="v${i}" aria-pressed="${durch?h.stimme===i:W[0]===i}" ${durch||i===h.mein?'disabled':''}>${FKARTE.werk(w,{fuss:fuss(w)+(i===h.mein?'<div class="ur"><b>Das ist deine eigene.</b></div>':'')})}</button>`).join('')}</div>`;if(!durch)u=`<button class="go" data-tu="stimme" ${W.length?'':'disabled'}>${W.length?'Dafür stimmen':'Wähle eine aus'}</button>`}
   if(t.phase==='ergebnis'){const b=t.werke.filter(w=>w.sieg);o+=`<p class="info">${b.length===1?(b[0].von===m.ich?'Du gewinnst die Runde!':NN(b[0].von)+' gewinnt die Runde.'):b.length?'Gleichstand!':'Keine Stimmen in dieser Runde.'}</p><div class="werke">${(OHNE?[]:[...t.werke]).sort((a,b)=>b.z-a.z).map(w=>FKARTE.werk(w,{cls:w.sieg?'sieger':'',fuss:fuss(w)})).join('')}</div>`}
   return o+(u?`<div class="unten">${u}</div>`:'')+(t.phase==='fragen'||t.phase==='verdrehen'?'':punkte)}};
+const MASTERNAME=()=>{const g=Object.values(V.leute).find(p=>p.gm);return g?esc(g.name):'Der Gamemaster'};
 const avatarGross=id=>`<div style="width:120px;justify-self:center">${avatar(L(id||V.ich))}</div>`;
 function zeichne(){if(!V)return;const s=['bodenlos','luegentisch','kontext',...NEU].includes(V.scr),malt=s&&V.h?.tun==='malen';const br=s&&breit()&&!malt;OHNE=s&&(PC||br);app.className=br?'breit':s?malt?'spielt malt':'spielt':'';if(PC)parent.document.body.classList.toggle('malt',malt);
  document.body.className=(s?'spiel ':'')+(['luegentisch','hochstapler','deckname'].some(x=>V.scr===x||V.spiel===x)?'warm':['kontext','krickel'].some(x=>V.scr===x||V.spiel===x)?'kalt':'');
- const A=ANSICHT[V.scr](V).replace(zuschauer,V.gm?.nur?leiter:zuschauer);setze(app,br?`<div class="buehne skala" data-k="b">${tafel[V.scr](V.t)}</div><div class="platz" data-k="p">${A}</div>`:A);if(br)GROSS(app.firstElementChild);MALEN.bereit();$('pause').hidden=!V.pause;setze($('pg'),V.pause?MASTER.knopf(1):'');$('pt').textContent=(PC?'Links':WO())+' geht es gleich weiter.';uhr();
+ const A=ANSICHT[V.scr](V).replace(zuschauer,V.gm?.nur?leiter:zuschauer)+(V.kf?`<div class="kfrei" data-k="kf">${KRONE}<span>${Object.values(V.leute).some(p=>p.gm)?MASTERNAME()+' ist weg.':'Niemand steuert.'}</span><button data-tu="krone">Krone übernehmen</button></div>`:'');setze(app,br?`<div class="buehne skala" data-k="b">${tafel[V.scr](V.t)}</div><div class="platz" data-k="p">${A}</div>`:A);if(br)GROSS(app.firstElementChild);MALEN.bereit();$('pause').hidden=!V.pause;setze($('pg'),V.pause?MASTER.knopf(1)+(V.kf?'<button class="go" data-tu="krone">Krone übernehmen</button>':''):'');$('pt').textContent=V.s?V.gm?'Tippe auf die Krone, um weiterzuspielen.':MASTERNAME()+' macht gleich weiter.':(PC?'Links':WO())+' geht es gleich weiter.';uhr();
  if(V.b&&!PC){MUSIK.stelle(hoert?2:0);MUSIK.soll((V.scr==='lobby'||V.scr==='ende')&&!V.pause)}}
 addEventListener('resize',()=>{if(V&&!prof)zeichne()});
 function zeige(m){if(!ANSICHT[m.scr])return;if(prof?.offen&&m.scr==='lobby'){V=m;MASTER.zeige(m);return}if(!m.h?.loesen)loest=false;
@@ -1010,7 +1025,7 @@ const profilZeichnen=()=>{const n=$('nm');if(n)prof.name=n.value;app.className='
 const TU={
  av(v){profilZeichnen();prof.av=+v;setze(app,maske())},farbe(v){profilZeichnen();prof.farbe=+v;setze(app,maske())},
  hoeren(){hoert=!hoert;if(hoert)STIMME.wecke();STIMME.stelle(hoert);zeichne()},
- gm(){MASTER.auf();uhr()},
+ gm(){MASTER.auf();uhr()},krone(){HANDY.sende({t:'krone'})},
  profil(){prof={...neuesProfil(),name:L(V.ich).name,av:L(V.ich).av,farbe:L(V.ich).farbe,offen:true};setze(app,maske())},
  async rein(_,b){const n=$('nm').value.trim();if(!n){$('er').textContent='Bitte gib deinen Namen ein.';return}b.disabled=true;const p={av:prof.av,farbe:prof.farbe};prof.offen=false;const ok=await HANDY.beitreten(n,p);b.disabled=false;if(!ok&&$('er'))$('er').textContent='Das Spiel antwortet nicht. Ist es am Tablet oder PC noch offen?'},
  raum(){const c=$('rc').value.trim().toUpperCase();if(!/^[A-HJ-NP-Z2-9]{5}$/.test(c)){$('er').textContent='Der Code hat 5 Zeichen.';return}location.href='/'+c},

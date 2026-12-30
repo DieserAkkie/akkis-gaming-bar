@@ -67,7 +67,7 @@ export class Raum extends DurableObject {
 
   webSocketMessage(ws, text) {
     const tags = this.ctx.getTags(ws);
-    if (typeof text !== "string" || text.length > (tags[0] === "host" ? 200000 : 4000)) return zu(ws, 1009, "zu lang");
+    if (typeof text !== "string" || text.length > (tags[0] === "host" ? 200000 : 20000)) return zu(ws, 1009, "zu lang");
     let d; try { d = JSON.parse(text); } catch { return; }
     if (!d || typeof d !== "object") return;
     if (tags[0] === "host") {

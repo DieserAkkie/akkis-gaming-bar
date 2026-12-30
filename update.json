@@ -1,7 +1,7 @@
 {
- "version": "1.8.1",
- "code": 13,
+ "version": "1.8.2",
+ "code": 14,
  "size": 6100546,
- "sha256": "1b273852055b09dd4c56fac694f654cf09ac65a9cdcdab8007e9e175adae3184",
- "neu": "Der Streamer-Modus ist weg. Hauptmenü und Spiele sind immer zu sehen. Wer am PC nicht mitspielen will, tippt auf „Nicht am PC mitspielen“, dann fällt nur der Platz rechts weg."
+ "sha256": "06e50c150523ccb63e849beef90d3eb9144d6af67ed23646cf9abc3f4e0b7913",
+ "neu": "Der Gamemaster kommt am Handy jederzeit zurück ins Hauptmenü und zeigt die Regeln für alle auf dem Bildschirm. Am PC gibt es einen Knopf zum Beenden."
 }

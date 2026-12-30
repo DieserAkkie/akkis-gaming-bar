@@ -1,7 +1,7 @@
 {
- "version": "1.4.0",
- "code": 8,
- "size": 8369730,
- "sha256": "d44e0dbc9f2b4e251c802167f068062aeea466c1f79b099da1749412c25b5054",
- "neu": "Neues Spiel Deckname. Beim Hochstapler Hinweise laut sagen statt tippen und „Ich kenne das Wort“. Der Sprecher liest Lücken nicht mehr als Unterstrich vor."
+ "version": "1.5.0",
+ "code": 9,
+ "size": 8431170,
+ "sha256": "4a4b1e6a38ed9c58abb1abb2addea7ea9adce84545e9b299db3ef84e187b5d0e",
+ "neu": "Neuer Look für alle acht Spiele, das Menü und die Siegerehrung. Bei Deckname könnt ihr den Chef selbst bestimmen, NPCs geben bessere Hinweise und der Sprecher lobt seltener."
 }

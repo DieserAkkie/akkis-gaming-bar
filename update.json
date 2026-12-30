@@ -1,7 +1,7 @@
 {
- "version": "1.6.0",
- "code": 10,
- "size": 6075970,
- "sha256": "501c4410c3e576c933c07b0e26a76cfe4b82d250445f9194a87ebe921a397ef3",
- "neu": "Ein Handy ist jetzt Gamemaster: Spiel wählen, Teams mit dem Finger einteilen, Punkte, Zeit und Leute verwalten. Bodenlos hat neue, bösere Karten, die jeden Satz zu Ende führen. Der Lügentisch ist komplett neu gestaltet."
+ "version": "1.7.0",
+ "code": 11,
+ "size": 6096450,
+ "sha256": "373ef996c44ee9a5dba0d7bdba07c49635c4b2c56e108dcabf2894e01c5b25fc",
+ "neu": "Neues Spiel: Activity. Vorspielen, erklären und malen in zwei Teams, bis zu 10 Leute. Der Gamemaster schiebt die Leute in die Teams, tauscht Wörter und regelt Punkte und Zeit."
 }

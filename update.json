@@ -1,7 +1,7 @@
 {
- "version": "1.5.0",
- "code": 9,
- "size": 8431170,
- "sha256": "4a4b1e6a38ed9c58abb1abb2addea7ea9adce84545e9b299db3ef84e187b5d0e",
- "neu": "Neuer Look für alle acht Spiele, das Menü und die Siegerehrung. Bei Deckname könnt ihr den Chef selbst bestimmen, NPCs geben bessere Hinweise und der Sprecher lobt seltener."
+ "version": "1.6.0",
+ "code": 10,
+ "size": 6075970,
+ "sha256": "501c4410c3e576c933c07b0e26a76cfe4b82d250445f9194a87ebe921a397ef3",
+ "neu": "Ein Handy ist jetzt Gamemaster: Spiel wählen, Teams mit dem Finger einteilen, Punkte, Zeit und Leute verwalten. Bodenlos hat neue, bösere Karten, die jeden Satz zu Ende führen. Der Lügentisch ist komplett neu gestaltet."
 }

@@ -1,7 +1,7 @@
 {
- "version": "1.8.2",
- "code": 14,
- "size": 6100546,
- "sha256": "06e50c150523ccb63e849beef90d3eb9144d6af67ed23646cf9abc3f4e0b7913",
- "neu": "Der Gamemaster kommt am Handy jederzeit zurück ins Hauptmenü und zeigt die Regeln für alle auf dem Bildschirm. Am PC gibt es einen Knopf zum Beenden."
+ "version": "1.9.0",
+ "code": 15,
+ "size": 6116930,
+ "sha256": "654950bcbd8d7b2528de29f946324cb6957ab3fb8bb0dbe46c5f773bdeb3ecfd",
+ "neu": "Neue Menüs: Einstellungen als Karten mit Schaltern und der Gamemaster mit Reitern, am Handy und jetzt auch am PC und Tablet."
 }
